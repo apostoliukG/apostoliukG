@@ -1,6 +1,6 @@
 # Hi, I'm Andrii 👋
 
-Senior Software Engineer with 10 years of experience building front-end for e-commerce and SaaS platforms. Currently at **BigCommerce**, where I work on catalog and inventory features used by thousands of merchants.
+Senior Software Engineer with 9+ years of experience building front-end for e-commerce and SaaS platforms. Currently at **BigCommerce**, where I work on catalog and inventory features used by thousands of merchants.
 
 **Stack:** React · TypeScript · Node.js · Next.js · Angular · GraphQL / REST
 
